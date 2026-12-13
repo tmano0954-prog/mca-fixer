@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC World Fixer &amp; Version Converter</title>
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>MC World Fixer &amp; Version Converter</h1>
+    <p class="subtitle">Repair corrupted chunks &amp; level.dat, then convert between Java versions locally in your browser.</p>
+
+    <section class="card" id="upload-card">
+      <h2>1. Select World (.zip)</h2>
+      <label class="dropzone" id="dropzone" for="world-input">
+        <input type="file" id="world-input" accept=".zip" hidden />
+        <span id="drop-label">Drop a Minecraft world <strong>.zip</strong> here, or click to choose a file</span>
+      </label>
+    </section>
+
+    <section class="card hidden" id="diagnostic-card">
+      <h2>2. World Diagnostics</h2>
+      <ul class="diag-list">
+        <li><strong>World Folder:</strong> <span id="diag-world-name">-</span></li>
+        <li><strong>Detected Format:</strong> <span id="diag-version">-</span></li>
+        <li><strong>level.dat Status:</strong> <span id="diag-level-status" class="badge">-</span></li>
+        <li><strong>Region Files Scanned:</strong> <span id="diag-regions">0</span></li>
+        <li><strong>Corrupted Chunks Found:</strong> <span id="diag-corrupt" class="badge">-</span></li>
+      </ul>
+    </section>
+
+    <section class="card hidden" id="convert-card">
+      <h2>3. Target Java Version &amp; Repair</h2>
+      <div class="controls">
+        <label for="target-version">Target Version:</label>
+        <select id="target-version"></select>
+        <button id="repair-btn" type="button">Repair &amp; Prepare Download</button>
+      </div>
+      <progress id="progress-bar" value="0" max="100"></progress>
+      <pre id="log-output" class="log"></pre>
+
+      <div id="download-box" class="download-box hidden">
+        <p class="download-status">
+          <strong>World ready!</strong> Corrupted chunks have been cleared so Minecraft cleanly regenerates them.
+        </p>
+        <a id="download-link" class="download-btn" download="fixed_world.zip">
+          Download Uncorrupted World (.zip)
+        </a>
+        <p class="download-hint">
+          Extract the downloaded <strong>.zip</strong> into your Minecraft <code>saves</code> folder, then open it in your selected Java version.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pako@2.1.0/dist/pako.min.js"></script>
+  <script type="module" src="src/app.js"></script>
+</body>
+  </html>
+  
