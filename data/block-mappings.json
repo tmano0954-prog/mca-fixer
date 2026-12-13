@@ -1,0 +1,131 @@
+{
+  "anyBlockAllowed": true,
+  "allowCustomBlockIds": true,
+  "defaultRepairMode": "exact-coordinates",
+  "quickPickBlocks": [
+    "minecraft:stone",
+    "minecraft:cobblestone",
+    "minecraft:oak_planks",
+    "minecraft:glass",
+    "minecraft:quartz_block",
+    "minecraft:red_wool",
+    "minecraft:iron_block",
+    "minecraft:air"
+  ],
+  "byVersion": {
+    "26.4": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "26.3": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "26.2": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "26.1": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "26.0": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "1.21.11": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "1.20.1": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "1.18.2": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": -64,
+      "maxY": 320,
+      "overrides": {}
+    },
+    "1.13.2": {
+      "anyBlock": true,
+      "format": "flattened-nbt",
+      "minY": 0,
+      "maxY": 256,
+      "overrides": {}
+    },
+    "1.12.2": {
+      "anyBlock": true,
+      "format": "legacy-id-data",
+      "minY": 0,
+      "maxY": 256,
+      "overrides": {
+        "minecraft:deepslate": { "id": 1, "data": 0 },
+        "minecraft:cobbled_deepslate": { "id": 4, "data": 0 }
+      }
+    },
+    "1.8": {
+      "anyBlock": true,
+      "format": "legacy-id-data",
+      "minY": 0,
+      "maxY": 256,
+      "overrides": {
+        "minecraft:deepslate": { "id": 1, "data": 0 }
+      }
+    },
+    "1.0": {
+      "anyBlock": true,
+      "format": "legacy-id-data",
+      "minY": 0,
+      "maxY": 128,
+      "overrides": {}
+    }
+  },
+  "legacyToFlattened": {
+    "0:0": "minecraft:air",
+    "1:0": "minecraft:stone",
+    "2:0": "minecraft:grass_block",
+    "3:0": "minecraft:dirt",
+    "4:0": "minecraft:cobblestone",
+    "5:0": "minecraft:oak_planks",
+    "20:0": "minecraft:glass",
+    "35:14": "minecraft:red_wool",
+    "42:0": "minecraft:iron_block",
+    "155:0": "minecraft:quartz_block"
+  },
+  "flattenedToLegacy": {
+    "minecraft:air": { "id": 0, "data": 0 },
+    "minecraft:stone": { "id": 1, "data": 0 },
+    "minecraft:grass_block": { "id": 2, "data": 0 },
+    "minecraft:dirt": { "id": 3, "data": 0 },
+    "minecraft:cobblestone": { "id": 4, "data": 0 },
+    "minecraft:oak_planks": { "id": 5, "data": 0 },
+    "minecraft:glass": { "id": 20, "data": 0 },
+    "minecraft:red_wool": { "id": 35, "data": 14 },
+    "minecraft:iron_block": { "id": 42, "data": 0 },
+    "minecraft:quartz_block": { "id": 155, "data": 0 }
+  }
+    }
+      
